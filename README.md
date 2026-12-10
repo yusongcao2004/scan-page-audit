@@ -1,5 +1,7 @@
 # Scan page audit
 
+English · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md)
+
 I use a CSV to choose one image for each printed page. The audit checks my selection against a known page count and an upright image size. It can also write numbered PNGs and a contact sheet in reading order.
 
 I tested these commands from the repository root on macOS with Python 3.9.6 and Pillow 11.3.0. I use the system interpreter in the examples. To use another interpreter, I export its path in `PYTHON`. The audit needs Pillow with its rotation, resampling, PNG and JPEG support. To redraw the samples I need Pillow 10.1 or later with FreeType for the scalable default font.
